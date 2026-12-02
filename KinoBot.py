@@ -18,7 +18,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 # НАСТРОЙКИ ЧЕРЕЗ ПЕРЕМЕННЫЕ ОКРУЖЕНИЯ
 # =========================
 TOKEN = os.getenv("BOT_TOKEN", "").strip()
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
+ADMIN_ID = int(os.getenv("ADMIN_ID", "994444870"))
 CHANNEL_ID = os.getenv("CHANNEL_ID", "").strip()  # например: @my_channel или -100...
 DB_PATH = os.getenv("DB_PATH", "kinobot.db")
 
